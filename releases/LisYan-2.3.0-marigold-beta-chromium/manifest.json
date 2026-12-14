@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "LisYan Marigold",
+  "version": "2.3.0",
+  "description": "Material You search launcher with clock, weather and calendar widgets. Beta release “Marigold”.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "icons": {},
+  "permissions": [
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "favicon-theme.js"
+      ],
+      "run_at": "document_end"
+    }
+  ]
+}

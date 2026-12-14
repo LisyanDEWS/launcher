@@ -1,0 +1,168 @@
+{
+  "settings": {
+    "language": "auto",
+    "theme": "system",
+    "logo": "google",
+    "logoText": "LisYan",
+    "logoFont": "theme",
+    "logoStyle": "classic",
+    "logoColor": "colorful",
+    "logoAnimation": "rise",
+    "logoSubtitle": "none",
+    "logoSubtitleText": "",
+    "fontTheme": "m3",
+    "searchSuggestions": true,
+    "colorSource": "mono",
+    "presetId": "ocean",
+    "customColor": "#6750a4",
+    "schemeVariant": "tonal",
+    "contrast": 0,
+    "wallpaperColors": [],
+    "wallpaperColorIndex": 0,
+    "wallpaperTone": "unknown",
+    "wallpaperSource": "none",
+    "wallpaperUrl": "",
+    "wallpaperDim": 35,
+    "wallpaperBlur": 0,
+    "wallpaperGrayscale": false,
+    "uiAnimation": "fluid",
+    "bookmarkShape": "circle",
+    "searchStyle": {
+      "preset": "expressive",
+      "width": 672,
+      "height": 64,
+      "radius": 32,
+      "focusRadius": 28,
+      "focusScale": 100,
+      "fill": "filled",
+      "opacity": 100,
+      "blur": 16,
+      "borderWidth": 0,
+      "borderColor": "outline",
+      "shadow": "none",
+      "focusRing": "none",
+      "fontSize": 18,
+      "fontWeight": 400,
+      "align": "start",
+      "icon": "search",
+      "button": "filled",
+      "offsetTop": 16,
+      "placeholder": "",
+      "aiButton": true,
+      "aiButtonSize": 34,
+      "aiButtonStyle": "accent",
+      "aiButtonIcon": "sparkles",
+      "aiButtonUrl": "https://www.google.com/search?q={q}&udm=50",
+      "aiMode": "toggle",
+      "aiDefaultOn": true
+    },
+    "textAnim": {
+      "preset": "expressive",
+      "enabled": true,
+      "enter": "rise",
+      "exit": "fall",
+      "enterDuration": 320,
+      "exitDuration": 220,
+      "stagger": 18,
+      "intensity": 55,
+      "easing": "spring",
+      "highlight": false,
+      "pasteAnim": true,
+      "selectParticles": true,
+      "caret": "bar",
+      "caretSmooth": true,
+      "caretBlink": "fade",
+      "typewriter": true,
+      "typewriterSpeed": 70
+    },
+    "widgets": [],
+    "homeLayout": {
+      "mode": "free",
+      "cell": 32,
+      "showGrid": "editing",
+      "guides": true
+    },
+    "launcherLayout": {
+      "logo": {
+        "custom": false,
+        "x": 0.5,
+        "y": 0.12,
+        "width": 340,
+        "scale": 100,
+        "visible": true
+      },
+      "search": {
+        "custom": false,
+        "x": 0.5,
+        "y": 0.28,
+        "width": 672,
+        "scale": 100,
+        "visible": true
+      },
+      "buttons": {
+        "custom": false,
+        "x": 0.5,
+        "y": 0.44,
+        "width": 672,
+        "scale": 100,
+        "visible": true,
+        "columns": 6,
+        "iconSize": 56,
+        "showAddButton": false
+      },
+      "addButton": {
+        "custom": false,
+        "x": 0.5,
+        "y": 0.6,
+        "width": 220,
+        "scale": 100,
+        "visible": false
+      },
+      "betterBar": {
+        "custom": false,
+        "x": 0.5,
+        "y": 0.62,
+        "width": 672,
+        "scale": 100,
+        "visible": false,
+        "config": {
+          "slots": [
+            {
+              "kind": "ai",
+              "label": ""
+            },
+            {
+              "kind": "incognito",
+              "label": ""
+            }
+          ],
+          "height": 56,
+          "radius": 28,
+          "attach": true,
+          "voice": true,
+          "placeholder": "",
+          "aiOn": true
+        }
+      }
+    },
+    "appMenu": {
+      "mode": "google",
+      "tab": "google",
+      "iconStyle": "themed",
+      "shape": "squircle",
+      "iconSize": 40,
+      "columns": 4,
+      "showLabels": true,
+      "newTab": true,
+      "picks": [],
+      "tools": []
+    },
+    "faviconTheme": {
+      "mode": "themed",
+      "color": "#f5f5f7"
+    }
+  },
+  "bookmarks": [],
+  "history": [],
+  "savedAt": "2026-12-14T19:47:20.638Z"
+}
